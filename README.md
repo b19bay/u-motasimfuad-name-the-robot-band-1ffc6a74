@@ -18,7 +18,7 @@ A robot band whose hit song demands the *humans* prove their humanity — and th
 MAKEFUN_OUTPUT_DIR=/tmp/out npx tsx main.ts
 ```
 
-This writes exactly the line above to `/tmp/out/entry.txt` (88 characters, no trailing newline).
+This writes exactly the line above to `/tmp/out/entry.txt` (83 characters, no trailing newline).
 
 ---
 
